@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AttendFlow | Admin View</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- SAME CSS -->
+    <link rel="stylesheet" href="AdminDashBoard.css">
+    <link rel="stylesheet" href="AdminView.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="logo">✔ AttendFlow <span>Admin View</span></div>
+
+    <div class="top-actions">
+        <button id="themeToggle" class="theme-btn">🌙 Dark</button>
+        <span class="user">Viewer</span>
+        <a href="MainPage.html" class="logout">Back</a>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="page-title">
+        <h1>Admin Dashboard (View Only)</h1>
+        <p id="todayDate"></p>
+    </section>
+
+    <!-- ONLY VIEW BUTTON -->
+    <div class="actions">
+        <button id="viewEmployees" class="secondary-btn">👥 View Employees</button>
+    </div>
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="stat-card">
+            <p>Total Employees</p>
+            <h2 id="totalEmployees">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Present Today</p>
+            <h2 id="presentToday">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Absent Today</p>
+            <h2 id="absentToday">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Attendance</p>
+            <h2 id="avgAttendance">0%</h2>
+        </div>
+    </section>
+
+    <!-- TABLE -->
+    <section class="table-box">
+        <h2>Employee Attendance & Tasks</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Emp ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Task</th>
+                    <th>Status</th>
+                    <th>Check In</th>
+                    <th>Check Out</th>
+                    <th>Hours</th>
+                    <th>Current Date</th>
+                    <th>Due Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+</main>
+
+<script src="AdminView.js"></script>
+
+<script>
+document.getElementById("todayDate").innerText =
+    new Date().toLocaleDateString("en-US", {
+        weekday: "long",
+        year: "numeric",
+        month: "long",
+        day: "numeric"
+    });
+</script>
+
+</body>
+</html>

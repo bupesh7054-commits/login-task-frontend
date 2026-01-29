@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>IZone Tech | Admin Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="AdminLoginPage.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+
+<div class="background-blur"></div>
+
+<div class="login-card animate__animated animate__fadeIn">
+    <div class="brand">
+        <h2 class="logo"><span class="green">IZone</span> Tech</h2>
+    </div>
+
+    <h1>Admin Access</h1>
+    <p class="subtitle">Secure login for system administrators</p>
+
+    <form id="loginForm">
+        <div class="input-group">
+            <label>Email or Username</label>
+            <input type="text" id="username" placeholder="Enter your credentials" required>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" id="password" placeholder="••••••••" required>
+        </div>
+
+        <!-- 🔐 FORGOT / CHANGE PASSWORD -->
+        <div class="forgot">
+            <a href="#" id="changePassword">Forgot / Change Password?</a>
+        </div>
+
+        <button id="login-btn" type="submit" class="login-btn">Secure Login</button>
+    </form>
+
+    <div class="extra">
+        <a href="MainPage.html">← Back to Portal</a>
+        <a href="#">Need Help?</a>
+    </div>
+</div>
+
+<script src="AdminLoginPage.js"></script>
+</body>
+</html>

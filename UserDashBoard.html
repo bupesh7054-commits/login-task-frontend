@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AttendFlow | User</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="UserDashBoard.css">
+
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+<header class="topbar">
+    <h2>AttendFlow</h2>
+    <a href="MainPage.html">Logout</a>
+</header>
+
+<main class="container">
+
+    <h1 id="welcomeUser"></h1>
+
+    <div style="display:flex; gap:15px; margin-bottom:25px;">
+        <button id="checkInBtn">✔ Check In</button>
+        <button id="checkOutBtn">⏰ Check Out</button>
+    </div>
+
+    <section class="user-stats">
+        <div class="box">
+            <h3>Today Status</h3>
+            <p id="todayStatus">-</p>
+        </div>
+        <div class="box">
+            <h3>Total Tasks</h3>
+            <p id="totalTasks">0</p>
+        </div>
+        <div class="box">
+            <h3>Attendance %</h3>
+            <p id="attendancePercent">0%</p>
+        </div>
+    </section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Task</th>
+                <th>Status</th>
+                <th>Attendance</th>
+                <th>Due Date</th>
+            </tr>
+        </thead>
+        <tbody id="myTasks"></tbody>
+    </table>
+
+</main>
+
+<script src="UserDashBoard.js"></script>
+</body>
+</html>

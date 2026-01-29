@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>IZone Tech | User Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="UserLoginForm.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+<div class="background-blur"></div>
+
+<div class="login-card">
+    <div class="brand">
+        <h2 class="logo"><span class="green">izone</span> Tech</h2>
+    </div>
+
+    <h1>Welcome Back</h1>
+    <p class="subtitle">Please enter your details to access your task dashboard</p>
+
+    <form id="loginform">
+        <div class="input-group">
+            <label>Username</label>
+            <input type="text" id="usename" placeholder="Enter Your Name" required>
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input type="email" id="mail-id" placeholder="Enter your Email Id" required>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter Your Password" required>
+        </div>
+
+        <div class="input-group">
+            <label>Task Assigned</label>
+            <input type="text" id="task" placeholder="Enter Your task" required>
+        </div>
+
+        <div class="input-group">
+            <label>Role</label>
+            <input type="text" id="role" placeholder="Enter Your Role" required>
+        </div>
+
+        <button type="submit" class="btn">Login to Dashboard</button>
+    </form>
+</div>
+
+<script src="UserLoginForm.js"></script>
+</body>
+</html>

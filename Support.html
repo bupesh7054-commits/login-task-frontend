@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Support | AttendFlow</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+
+    <link rel="stylesheet" href="support.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="support-header">
+        <h1>AttendFlow Support</h1>
+        <p>Need help? Contact the Admin or raise a query</p>
+    </header>
+
+    <!-- Main Container -->
+    <div class="support-container">
+
+        <!-- Admin Contact Card -->
+        <div class="card admin-card">
+            <h2>Admin Contact</h2>
+
+            <div class="info">
+                <span>👤 Name:</span>
+                <p>System Administrator</p>
+            </div>
+
+            <div class="info">
+                <span>📧 Email:</span>
+                <p>admin@attendflow.com</p>
+            </div>
+
+            <div class="info">
+                <span>📞 Phone:</span>
+                <p>+91 98765 43210</p>
+            </div>
+
+            <div class="info">
+                <span>⏰ Support Time:</span>
+                <p>Mon – Fri | 9:00 AM – 6:00 PM</p>
+            </div>
+        </div>
+
+        <!-- Query Form -->
+        <div class="card form-card">
+            <h2>Raise a Support Query</h2>
+
+            <form id="supportForm">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label>Issue Type</label>
+                <select id="issue" required>
+                    <option value="">Select issue</option>
+                    <option>Attendance Issue</option>
+                    <option>Login Problem</option>
+                    <option>Task Update Issue</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Message</label>
+                <textarea id="message" placeholder="Describe your issue..." required></textarea>
+
+                <button type="submit">Submit Query</button>
+            </form>
+            <button class="admin-reply-btn" onclick="adminReplyPopup()">
+              View Admin Reply
+            </button>
+
+             <button class="view-chat-btn" onclick="viewChatThread()">
+               View Conversation
+            </button>
+
+
+
+            <p id="successMsg"></p>
+        </div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="support.js"></script>
+</body>
+</html>

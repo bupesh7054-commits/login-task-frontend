@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Support | AttendFlow</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="AdminSupport.css">
+</head>
+<body>
+
+<header class="admin-header">
+    <h1>Admin Support Panel</h1>
+    <p>Manage user queries & replies</p>
+</header>
+
+<div class="container">
+
+    <!-- Ticket Details -->
+    <div class="card">
+        <h2>Ticket Details</h2>
+
+        <div class="detail"><strong>Ticket ID:</strong> AF-1023</div>
+        <div class="detail"><strong>User Name:</strong> Bupesh</div>
+        <div class="detail"><strong>Email:</strong> bupesh@gmail.com</div>
+        <div class="detail"><strong>Issue Type:</strong> Attendance Issue</div>
+        <div class="detail"><strong>Message:</strong>
+            <p class="user-msg">Attendance not updated for today.</p>
+        </div>
+
+        <div class="status-box">
+            <span>Status:</span>
+            <span id="status" class="status pending">Pending</span>
+        </div>
+    </div>
+
+    <!-- Admin Actions -->
+    <div class="card">
+        <h2>Admin Actions</h2>
+
+        <button class="reply-btn" onclick="sendReply()">Send Reply</button>
+        <button class="view-btn" onclick="viewConversation()">View Conversation</button>
+        <button class="close-btn" onclick="closeTicket()">Close Ticket</button>
+    </div>
+
+</div>
+
+<script src="AdminSupport.js"></script>
+</body>
+</html>
